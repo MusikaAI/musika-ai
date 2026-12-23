@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUSIKA AI</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #10101f;
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 30px 15px;
+  background: linear-gradient(135deg,#6326c9,#e044a3);
+}
+
+h1 {
+  font-size: 35px;
+  margin: 10px;
+}
+
+main {
+  padding: 25px 18px;
+}
+
+p {
+  color: #d5d5e5;
+}
+
+select, textarea, button {
+  width: 100%;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+textarea {
+  height: 110px;
+}
+
+button {
+  background: #a84cf5;
+  color: white;
+  font-weight: bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🎵 MUSIKA AI</h1>
+<p>La musique africaine entre dans une nouvelle dimension.</p>
+</header>
+
+<main>
+
+<h2>Crée ta propre musique</h2>
+
+<p>Choisis ta langue et décris la chanson que tu souhaites.</p>
+
+<select id="langue">
+<option value="fr">Français</option>
+<option value="ee">Éwé</option>
+</select>
+
+<textarea id="idee" placeholder="Décris ta chanson ici..."></textarea>
+
+<button onclick="creerMusique()">Créer ma musique 🎤</button>
+
+<p id="message"></p>
+
+</main>
+
+<script>
+function creerMusique() {
+ const idee = document.getElementById("idee").value;
+ const langue = document.getElementById("langue").value;
+ const message = document.getElementById("message");
+
+ if (!idee.trim()) {
+   message.textContent = "Décris d'abord ta chanson !";
+   return;
+ }
+
+ message.textContent =
+ "Ton idée de chanson est prête. Le moteur musical IA sera connecté prochainement !";
+}
+</script>
+
+</body>
+</html>
